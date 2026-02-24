@@ -1,0 +1,10 @@
+{
+   "Name": "c0ffix.PilotFFA",
+   "Description": "A custom gamemode of FFA with no Titans.",
+
+   "LoadPriority": 0,
+   "ConVars": [],
+   "ConCommands": [],
+   "Scripts": [],
+   "Localisation": []
+}
