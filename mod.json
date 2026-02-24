@@ -1,10 +1,32 @@
 {
    "Name": "c0ffix.PilotFFA",
    "Description": "A custom gamemode of FFA with no Titans.",
+   "Version": "0.1.0",
 
-   "LoadPriority": 0,
+   "LoadPriority": 1,
    "ConVars": [],
    "ConCommands": [],
-   "Scripts": [],
-   "Localisation": []
+   "Scripts": [
+      {
+         "Path": "gamemodes/_gamemode_pffa.nut",
+      "RunOn": "SERVER && MP"
+      },
+      {
+         "Path": "gamemodes/cl_gamemode_pffa.nut",
+         "RunOn": "CLIENT && MP"
+      },
+      {
+         "Path": "gamemodes/sh_gamemode_pffa.nut",
+         "RunOn": "MP",
+         "ClientCallback": {
+               "Before": "pffa_init"
+         },
+         "ServerCallback": {
+               "Before": "pffa_init"
+         }
+      }
+],
+   "Localisation": [
+      "resource/pffa_localisation_english.txt"
+   ]
 }
